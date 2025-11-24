@@ -16,18 +16,18 @@ function getDatabase() {
         cursos: [ { id: 1, nome: "Análise e Desenvolvimento de Sistemas" }, { id: 2, nome: "Ciência da Computação" }, { id: 3, nome: "Engenharia de Software" } ],
         categorias: [ { id: 1, nome: "Ensino" }, { id: 2, nome: "Pesquisa" }, { id: 3, nome: "Extensão" } ],
         usuarios: [
-            { id: 1, nome: "Maria Eduarda Schmidt", email: "maria.schmidt@aluno.fmp.edu.br", matricula: "2023001", cpf: "11111111111", password: "111", tipo: "ALUNO", fase: 3, curso_id: 1, curso: { id: 1, nome: "Análise e Desenvolvimento de Sistemas" } },
-            { id: 2, nome: "Leonardo de Oliveira", email: "leo.oliveira@aluno.fmp.edu.br", matricula: "2023002", cpf: "22222222222", password: "222", tipo: "ALUNO", fase: 2, curso_id: 2, curso: { id: 2, nome: "Ciência da Computação" } },
-            { id: 3, nome: "João Pedro Carvalho", email: "joao.carvalho@fmp.edu.br", matricula: "C045", cpf: "33333333333", password: "333", tipo: "COORDENADOR", curso_id: 1, curso_coordenado: { id: 1, nome: "Análise e Desenvolvimento de Sistemas" } },
-            { id: 4, nome: "Carla Mendes", email: "carla.mendes@fmp.edu.br", matricula: "S082", cpf: "44444444444", password: "444", tipo: "SECRETARIA" },
-            { id: 5, nome: "Admin do Sistema", email: "admin@fmp.edu.br", matricula: "A001", cpf: "55555555555", password: "555", tipo: "ADMINISTRADOR" }
+            { id: 1, nome: "Aluno 1", email: "aluno1@aluno.fmp.edu.br", matricula: "2023001", cpf: "11111111111", password: "111", tipo: "ALUNO", fase: 3, curso_id: 1, curso: { id: 1, nome: "Análise e Desenvolvimento de Sistemas" } },
+            { id: 2, nome: "Aluno 2", email: "aluno2@aluno.fmp.edu.br", matricula: "2023002", cpf: "22222222222", password: "222", tipo: "ALUNO", fase: 2, curso_id: 2, curso: { id: 2, nome: "Ciência da Computação" } },
+            { id: 3, nome: "Coordenador", email: "coordenador@fmp.edu.br", matricula: "C045", cpf: "33333333333", password: "333", tipo: "COORDENADOR", curso_id: 1, curso_coordenado: { id: 1, nome: "Análise e Desenvolvimento de Sistemas" } },
+            { id: 4, nome: "Secretaria", email: "secretaria@fmp.edu.br", matricula: "S082", cpf: "44444444444", password: "444", tipo: "SECRETARIA" },
+            { id: 5, nome: "Administrador", email: "admin@fmp.edu.br", matricula: "A001", cpf: "55555555555", password: "555", tipo: "ADMINISTRADOR" }
         ],
         certificados: [
             // AQUI ESTÁ A CORREÇÃO (Data URI)
             {
                 "id": 1,
                 "requerente_id": 1,
-                "requerente": { "id": 1, "nome": "Maria Eduarda Schmidt", "matricula": "2023001" },
+                "requerente": { "id": 1, "nome": "Aluno 1", "matricula": "2023001" },
                 "categoria_id": 3,
                 "categoria": "Extensão",
                 "nome_certificado": "Palestra de IA na NUVEM",
@@ -44,7 +44,7 @@ function getDatabase() {
             {
                 "id": 2,
                 "requerente_id": 1,
-                "requerente": { "id": 1, "nome": "Maria Eduarda Schmidt", "matricula": "2023001" },
+                "requerente": { "id": 1, "nome": "Aluno 1", "matricula": "2023001" },
                 "categoria_id": 2,
                 "categoria": "Pesquisa",
                 "nome_certificado": "Artigo sobre Docker",
@@ -61,7 +61,7 @@ function getDatabase() {
             {
                 "id": 3,
                 "requerente_id": 1,
-                "requerente": { "id": 1, "nome": "Maria Eduarda Schmidt", "matricula": "2023001" },
+                "requerente": { "id": 1, "nome": "Aluno 1", "matricula": "2023001" },
                 "categoria_id": 1,
                 "categoria": "Ensino",
                 "nome_certificado": "Curso de Python",
@@ -78,7 +78,7 @@ function getDatabase() {
             {
                 "id": 4,
                 "requerente_id": 1,
-                "requerente": { "id": 1, "nome": "Maria Eduarda Schmidt", "matricula": "2023001" },
+                "requerente": { "id": 1, "nome": "Aluno 1", "matricula": "2023001" },
                 "categoria_id": 3,
                 "categoria": "Extensão",
                 "nome_certificado": "Seminário de Banco de Dados",
